@@ -11,7 +11,7 @@ A group dedicated to provide information and cooperative assistance about the to
 ### O podés ingresar a nuestro Discord [https://discord.gg/wQUntsrU3a](https://discord.gg/wQUntsrU3a)
 ### XMPP en https://xmpp.link/#mesharg%40conference.conversations.im%3Fjoin - xmpp:mesharg@conference.conversations.im
 ### Matrix https://matrix.to/#/%23meshtastic-argentina:matrix.org
-### Mándanos un mail a contacto(en)mesharg.com.ar
+### Suscribite a nuestra lista de correo mesh-arg+subscribe (@) googlegroups.com
 ---
 Breve listado de mapas online, conviene ir revisando todos periódicamente y cada uno tiene su configuración particular:
 
